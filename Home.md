@@ -5,6 +5,8 @@ su hduser
 sudo ambari-server start
 sudo ambari-server stop
 
+localhost:8080 admin/admin -  have problem to setup hadoop cluster using ambari
+
 I used this site to install ambari
 https://thecustomizewindows.com/2017/07/how-to-install-apache-ambari-on-ubuntu-16-04-to-manage-hadoop-cluster/
 
