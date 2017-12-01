@@ -34,7 +34,7 @@ https://www.ssh.com/ssh/copy-id
 
 SSH related urls
 https://ubuntuforums.org/showthread.php?t=1860073
-https://ubuntuforums.org/showthread.php?t=1860073
+http://ubuntuhandbook.org/index.php/2016/04/enable-ssh-ubuntu-16-04-lts/
 
 trouble shooting ambari
 https://ambari.apache.org/1.2.1/installing-hadoop-using-ambari/content/ambari-chap5-1.html
