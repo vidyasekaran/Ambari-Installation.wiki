@@ -11,6 +11,7 @@ ambari detail : https://ambari.apache.org/1.2.1/installing-hadoop-using-ambari/c
 
 I used this site to install ambari
 https://thecustomizewindows.com/2017/07/how-to-install-apache-ambari-on-ubuntu-16-04-to-manage-hadoop-cluster/
+ssh installation https://ambari.apache.org/1.2.1/installing-hadoop-using-ambari/content/ambari-chap1-5-2.html
 
 Used this site to for ambari commands and to setup hadoop cluster using ambari
 http://www.edupristine.com/blog/hadoop-installation-using-ambari
