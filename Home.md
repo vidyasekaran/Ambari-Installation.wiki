@@ -30,4 +30,12 @@ https://www.digitalocean.com/community/questions/ssh-won-t-login-permission-deni
 
 https://superuser.com/questions/215504/permissions-on-private-key-in-ssh-folder
 https://www.ssh.com/ssh/copy-id
+
+
+SSH related urls
+https://ubuntuforums.org/showthread.php?t=1860073
+https://ubuntuforums.org/showthread.php?t=1860073
+
+trouble shooting ambari
 https://ambari.apache.org/1.2.1/installing-hadoop-using-ambari/content/ambari-chap5-1.html
+https://community.hortonworks.com/questions/11645/3-node-ambari-server-setup.html
